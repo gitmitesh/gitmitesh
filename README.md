@@ -49,7 +49,7 @@ Temporal Modeling, and Predictive Analytics.
 - [ORCID](https://orcid.org/0009-0008-6042-9059)
 - [Zenodo](YOUR_ZENODO_URL)
 - [Google Scholar]()
-- [LinkedIn](www.linkedin.com/in/mitesh-singh-39ba3a64)
+- [LinkedIn](https://www.linkedin.com/in/mitesh-singh-39ba3a64/)
 
 ---
 
