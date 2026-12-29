@@ -19,7 +19,7 @@ to address complex real-world problems.
 ## Education
 
 - **M.S. in Data Science** — Rochester Institute of Technology (RIT)
-- **Bachelor of Technology in Electronics and Communications**
+- **B.Tech in Electronics and Communications** — U.P Technical University
 
 ## Research Interests
 
