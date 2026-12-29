@@ -1,16 +1,57 @@
-## Hi there 👋
+# Mitesh Singh
 
-<!--
-**gitmitesh/gitmitesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Scientist | Independent Researcher**
 
-Here are some ideas to get you started:
+Novi, Michigan, USA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+Data Scientist with an academic background in Data Science
+and Mathematics, focused on applied machine learning and
+independent scientific research.
+
+My research focuses on developing data-driven methodologies,
+predictive models, and reproducible research frameworks
+to address complex real-world problems.
+
+## Education
+
+- **M.S. in Data Science** — Rochester Institute of Technology (RIT)
+- **Bachelor of Technology in Electronics and Communications**
+
+## Research Interests
+
+- Machine Learning
+- Time-Series Analysis and Forecasting
+- Deep Learning
+- Natural Language Processing (NLP)
+- Bibliometrics and Scientometrics
+- Predictive Analytics
+- Emerging Research Topic Forecasting
+
+## Research Projects
+
+### Forecasting Emerging Research Topics Using OpenAlex
+
+A temporal benchmark of machine learning and bibliometric
+growth indicators for identifying and forecasting emerging
+scientific research topics.
+
+**Research areas:** Machine Learning, Bibliometrics,
+Temporal Modeling, and Predictive Analytics.
+
+**Status:** Manuscript in preparation.
+
+## Research Profiles
+
+- [ORCID](https://orcid.org/0009-0008-6042-9059)
+- [Zenodo](YOUR_ZENODO_URL)
+- [Google Scholar]()
+- [LinkedIn](www.linkedin.com/in/mitesh-singh-39ba3a64)
+
+---
+
+*Committed to reproducible research, open science,
+and data-driven scientific discovery.*
