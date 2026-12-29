@@ -47,8 +47,8 @@ Temporal Modeling, and Predictive Analytics.
 ## Research Profiles
 
 - [ORCID](https://orcid.org/0009-0008-6042-9059)
-- [Zenodo](https://zenodo.org/search?q=creators.orcid:0009-0008-6042-9059)
-- [Google Scholar]()
+- Zenodo - Research datasets and software (Coming soon)
+- Google Scholar — Research publications and citations (Coming soon)
 - [LinkedIn](https://www.linkedin.com/in/mitesh-singh-39ba3a64/)
 
 ---
